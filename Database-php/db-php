@@ -1,0 +1,13 @@
+<?php
+
+    $host = 'localhost';
+    $db = 'test1';
+    $user = 'root';
+    $pass = '';
+
+    try{
+        $conn = mysqli_connect($host,$db,$user,$pass);
+    }catch(mysqli_sql_exception $e){
+        echo $e->getMessage();
+    };
+?>
